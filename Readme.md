@@ -1,7 +1,8 @@
 # Личный проект «{{projectTitle}}»
 
 * Студент: [{{Юлия Маракулина}}]({{userProfile}}).
-* Наставник: `Юлия`.
+* Наставник: `Катя`.
+* Сайт: [Мой проект Седона] (https://yuliyamar.github.io/file-Users-uliamarakulina-Documents-sedona/)
 
 ---
 
